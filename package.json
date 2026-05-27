@@ -1,0 +1,30 @@
+{
+  "name": "gameapi-cli",
+  "version": "1.0.0",
+  "description": "Interactive CLI search and download tool for Hydra Launcher game sources",
+  "main": "cli.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node cli.js",
+    "search": "node cli.js search",
+    "update": "node cli.js update",
+    "server": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "downloader",
+    "hydra",
+    "cli",
+    "interactive"
+  ],
+  "author": "Antigravity & FxxMorgan",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "commander": "^12.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "picocolors": "^1.0.1",
+    "prompts": "^2.4.2"
+  }
+}

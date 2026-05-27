@@ -1,0 +1,57 @@
+[
+  {
+    "id": "steamrip",
+    "name": "SteamRip",
+    "url": "https://hydralinks.cloud/sources/steamrip.json"
+  },
+  {
+    "id": "fitgirl",
+    "name": "FitGirl Repacks",
+    "url": "https://raw.githubusercontent.com/vladmandic/fitgirl/main/fitgirl.json"
+  },
+  {
+    "id": "dodi",
+    "name": "DODI Repacks",
+    "url": "https://hydralinks.cloud/sources/dodi.json"
+  },
+  {
+    "id": "gog",
+    "name": "GOG Games",
+    "url": "https://hydralinks.cloud/sources/gog.json"
+  },
+  {
+    "id": "atop-games",
+    "name": "Atop Games",
+    "url": "https://hydralinks.cloud/sources/atop-games.json"
+  },
+  {
+    "id": "empress",
+    "name": "Empress",
+    "url": "https://hydralinks.cloud/sources/empress.json"
+  },
+  {
+    "id": "kaoskrew",
+    "name": "KaOsKrew",
+    "url": "https://hydralinks.cloud/sources/kaoskrew.json"
+  },
+  {
+    "id": "onlinefix",
+    "name": "Online-Fix",
+    "url": "https://hydralinks.cloud/sources/onlinefix.json"
+  },
+  {
+    "id": "repack-games",
+    "name": "Repack Games",
+    "url": "https://hydralinks.cloud/sources/repack-games.json"
+  },
+  {
+    "id": "tinyrepacks",
+    "name": "TinyRepacks",
+    "url": "https://hydralinks.cloud/sources/tinyrepacks.json"
+  },
+  {
+    "id": "xatab",
+    "name": "Xatab",
+    "url": "https://hydralinks.cloud/sources/xatab.json"
+  }
+]

@@ -1,0 +1,42 @@
+# -----------------------------------------------
+# Game Search Hub — .gitignore
+# -----------------------------------------------
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache — individual feed files are user-local;
+# exclude all but keep the directory tracked.
+cache/*.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+dist/
+build/
+out/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor config
+.idea/
+.vscode/
+*.suo
+*.user
+*.workspace
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
